@@ -14,4 +14,33 @@ You should also pair the HTC Vive Trackers for your both hands with your VR head
 - Open an existing project or start a new one in the Unity Editor.
 - Import VRTRIX Glove Unity3D Plugin Unity package into the project.
 
+![](http://blog.leapmotion.com/wp-content/uploads/2017/07/IESetupDiagram.png)
+
+## Changing Unity Settings
+First you need to set API Compatibility Level to “.NET 2.0”
+Go to Edit -> Project Settings -> Player, In Other Settings -> Optimization, change API Compatibility Level to “.NET 2.0”.
+
+Then if you you want to use VRTRIX Data Glove under VR mode, you should check the "Virtual Reality Support" and choose "Openvr".
+
+![](http://blog.leapmotion.com/wp-content/uploads/2017/07/IESetupDiagram.png)
+
+## About this Wiki
+This Wiki mainly documented the VRTRIX Glove Prefabs, Demo Scenes, Scripts & DLLs API for development and troubleshooting page.
+### **[[VRTRIX Glove Prefabs | VRTRIX Glove Prefabs]]**
+
+The core prefabs are Hand_3D & Hand_VR. They includes all low-level data streaming reading/connect & disconnect functions/vibration & calibration functions/auto-detect left or right hand/positional data fusion with HTC Vive Tracker etc. Simply drag one of them (for the right mode) to your Unity project, and you can start to see real-time rendered motion capture of your head in 3D/VR world!
+
+###  **[[VRTRIX Glove Demo Scenes | VRTRIX Glove Demo Scenes]]**
+
+Three demo scenes are included in the unity package. The first one is 3D mode data stream reading and glove status checking, you don't have to wear/pair the tracker for this scene. The second one is data stream reading in VR mode, it also includes the auto-alignment of heading and auto-detection of left/right hand.The third one is the demonstration of most interaction behaviors in VR experience, including teleporting, grabbing, throwing, gesture detection, UI and button touching. More interactions will be added in the future.
+
+###  **[[VRTRIX Glove APIs | VRTRIX Glove APIs]]**
+
+VRTRIX Glove APIs makes users able to get hands data stream, enable / disable some functions and access the low-level hardware functions including vibration/hardware magnetic calibration etc. Those APIs include managed CSharp API from Unity Scripts Classes and unmanaged C++ API from compiled dynamic linked library.
+
+###  **[[VRTRIX Glove Troubleshooting | VRTRIX Glove Troubleshooting]]**
+
+VRTRIX Glove Troubleshooting documents solutions for some frequent asked questions and also some known issues/bugs. If the information we provide can not solve your problem, feel free to contact us directly via email: info@vrtrix.com
+
+
 [hardware driver]: https://github.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/tree/master/drivers "hardware driver"
