@@ -19,7 +19,7 @@
 
 [[VRTRIX Glove APIs | VRTRIX Glove APIs]]
   - **[[Managed CSharp APIs]]**
-  - **[[Unmanaged C++ APIs]]**
+  - **[[Unmanaged CPP APIs]]**
 
 
 [[VRTRIX Glove Troubleshooting | VRTRIX Glove Troubleshooting]]
