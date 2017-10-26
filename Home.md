@@ -14,7 +14,7 @@ You should also pair the HTC Vive Trackers for your both hands with your VR head
 - Open an existing project or start a new one in the Unity Editor.
 - Import VRTRIX Glove Unity3D Plugin Unity package into the project.
 
-![](http://blog.leapmotion.com/wp-content/uploads/2017/07/IESetupDiagram.png)
+![](https://raw.githubusercontent.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/master/docs/img/unity_import.png?token=AXxfqGhUVa4pG4-IGYEYAQTCWEs9ZLB0ks5Z-2o8wA%3D%3D)
 
 ## Changing Unity Settings
 First you need to set API Compatibility Level to “.NET 2.0”
@@ -22,7 +22,7 @@ Go to Edit -> Project Settings -> Player, In Other Settings -> Optimization, cha
 
 Then if you you want to use VRTRIX Data Glove under VR mode, you should check the "Virtual Reality Support" and choose "Openvr".
 
-![](http://blog.leapmotion.com/wp-content/uploads/2017/07/IESetupDiagram.png)
+![](https://raw.githubusercontent.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/master/docs/img/unity_settings.png?token=AXxfqH708_l28aItx6GU9JL8fcsVLQOGks5Z-2rwwA%3D%3D)
 
 ## About this Wiki
 This Wiki mainly documented the VRTRIX Glove Prefabs, Demo Scenes, Scripts & DLLs API for development and troubleshooting page.
