@@ -15,7 +15,7 @@
     - [[Teleport]]
     - [[Grab]]
     - [[Throwing]]
-    - [[UI & Buttons]]
+    - [[UI and Buttons]]
 
 [[VRTRIX Glove APIs | VRTRIX Glove APIs]]
   - **[[Managed CSharp APIs]]**
