@@ -1,0 +1,1 @@
+![](https://github.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/blob/master/docs/img/left_hand_only.gif?raw=true)
