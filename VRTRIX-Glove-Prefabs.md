@@ -20,4 +20,6 @@ This prefab allows you to create an grabbable object in VR mode. Some status inf
 These prefabs allow you to create a throwable object in VR mode. You can choose the attachment method in the inspector panel of `VRTRIXGloveThrowable` script. And you can customize the hover events from the inspector panel of `VRTRIXGloveHoverEvents`. In the example scene `VRTRIXGloveVRInteraction`, a simple material color change is applied to the hover events.
 
 ## `VRTRIXLongBow`
-This prefab allows you to create a long bow that can be picked up and used by Data Glove in VR mode. Pick up the long bow using left hand and draw your bow using right hand. An virtual arrow will appear when you draw, then release right hand when you are ready to fire. **This prefab is currently under development, will be updated on next release.**
+This prefab allows you to create a long bow that can be picked up and used by Data Glove in VR mode. Pick up the long bow using left hand and draw your bow using right hand. An virtual arrow will appear when you draw, then release right hand when you are ready to fire. 
+
+****Please not that this prefab is currently under development, will be updated on next release.**
