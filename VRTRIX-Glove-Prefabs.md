@@ -17,4 +17,5 @@ This prefab is similar to `TeleportArea`, but instead of initiating a teleport a
 This prefab allows you to create an grabbable object in VR mode. Some status info will be displayed near the interactable object, such as which gameobject hovered on it and how long it has been grabbed. Note that for this prefab, gravity is NOT enabled so that when you release the hand, the interactable object will show up at its original position.
 
 ## `ThrowableBall/Cube`
-These prefabs allow you to create a throwable object in VR mode. You can choose the attachment method in the inspector panel of `VRTRIXGloveThrowable` script. 
+These prefabs allow you to create a throwable object in VR mode. You can choose the attachment method in the inspector panel of `VRTRIXGloveThrowable` script. And you can customize the hover events from the inspector panel of `VRTRIXGloveHoverEvents`. In the example scene `VRTRIXGloveVRInteraction`, a simple material color change is applied to the hover events.
+
