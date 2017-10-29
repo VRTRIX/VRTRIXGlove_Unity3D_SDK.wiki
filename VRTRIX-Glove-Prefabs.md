@@ -1,5 +1,5 @@
 # Getting Started with VRTRIX Glove Prefabs
-This VRTRIX Glove Unity3D Plugin includes several prefabs that can be integrated to your project immediately. Following instructions will discuss six of them in detail including `Hand_3D`, `Hand_VR`, `TeleportArea`, `TeleportPoint`, `ThrowableBall/Cube`,`VRTRIXLongBow`.
+This VRTRIX Glove Unity3D Plugin includes several prefabs that can be integrated to your project immediately. Following instructions will discuss six of them in detail including `Hand_3D`, `Hand_VR`, `TeleportArea`, `TeleportPoint`, `Interactable`, `ThrowableBall/Cube`,`VRTRIXLongBow`.
 
 ## `Hand_3D`
 This is the core prefab to integrate VRTRIX Data Glove in your 3D project. All functional modules are included in one CSharp script `VRTRIXGloveSimpleDataRead` under the root of this prefab. Simply drag this prefab to your project, then the full-hand rotation (3DOF) will be tracked in real time. The status of your data glove and some simple data logging will be also displayed on your screen. Start developing your 3D application by simply editing the script `VRTRIXGloveSimpleDataRead`!
@@ -13,5 +13,8 @@ This prefab allows you to put a teleport area on the floor, so that you can tele
 ## `TeleportPoint`
 This prefab is similar to `TeleportArea`, but instead of initiating a teleport area, this prefab initiate a single point of teleport destination. You can also choose the locked/unlocked property in the inspector panel of `VRTRIXGloveTelportPoint` script or enable/disable this at application runtime by modifying the script.
 
+## `Interactable`
+This prefab allows you to create an grabbable object in VR mode. Some status info will be displayed near the interactable object, such as which gameobject hovered on it and how long it has been grabbed. Note that for this prefab, gravity is NOT enabled so that when you release the hand, the interactable object will show up at its original position.
+
 ## `ThrowableBall/Cube`
-These prefabs allows you to create an throwable object in VR mode. 
+These prefabs allow you to create a throwable object in VR mode. You can choose the attachment method in the inspector panel of `VRTRIXGloveThrowable` script. 
