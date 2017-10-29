@@ -1,5 +1,5 @@
 # Getting Started with VRTRIX Glove Prefabs
-This VRTRIX Glove Unity3D Plugin includes several prefabs that can be integrated to your project immediately. Following instructions will discuss six of them in detail including `Hand_3D`, `Hand_VR`, `TeleportArea`, `TeleportPoint`, `Interactable`, `ThrowableBall/Cube`,`VRTRIXLongBow`.
+This VRTRIX Glove Unity3D Plugin includes several prefabs that can be integrated to your project immediately. Following instructions will discuss seven of them in detail including `Hand_3D`, `Hand_VR`, `TeleportArea`, `TeleportPoint`, `Interactable`, `ThrowableBall/Cube`,`VRTRIXLongBow`.
 
 ## `Hand_3D`
 This is the core prefab to integrate VRTRIX Data Glove in your 3D project. All functional modules are included in one CSharp script `VRTRIXGloveSimpleDataRead` under the root of this prefab. Simply drag this prefab to your project, then the full-hand rotation (3DOF) will be tracked in real time. The status of your data glove and some simple data logging will be also displayed on your screen. Start developing your 3D application by simply editing the script `VRTRIXGloveSimpleDataRead`!
@@ -19,3 +19,5 @@ This prefab allows you to create an grabbable object in VR mode. Some status inf
 ## `ThrowableBall/Cube`
 These prefabs allow you to create a throwable object in VR mode. You can choose the attachment method in the inspector panel of `VRTRIXGloveThrowable` script. And you can customize the hover events from the inspector panel of `VRTRIXGloveHoverEvents`. In the example scene `VRTRIXGloveVRInteraction`, a simple material color change is applied to the hover events.
 
+## `VRTRIXLongBow`
+This prefab allows you to create a long bow that can be picked up and used by Data Glove in VR mode. Pick up the long bow using left hand and draw your bow using right hand. An virtual arrow will appear when you draw, then release right hand when you are ready to fire. **This prefab is currently under development, will be updated on next release.**
