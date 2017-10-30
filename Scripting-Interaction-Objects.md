@@ -1,0 +1,64 @@
+Core Interaction Engine is built-in and generally don't require further second development. But developers can modify the event handling script when a certain interaction is triggered. Following are some example event handling code snippet for interaction objects.
+
+## `VRTRIXGloveInterationObject`
+This is the event handling script for a basic grabbable object.
+
+`OnHandHoverBegin` is an event that will be triggered when a Hand starts hovering over this object.
+
+```csharp
+using VRTRIX;
+using UnityEngine;
+
+private void OnHandHoverBegin(VRTRIXGloveGrab hand)
+{
+   if (textMesh != null)
+   {
+       textMesh.text = "Hovering hand: " + hand.name;
+   }
+}
+```
+`OnHandHoverEnd` is an event that will be triggered when a Hand stops hovering over this object.
+```csharp
+private void OnHandHoverEnd(VRTRIXGloveGrab hand)
+{
+   if (textMesh != null)
+   {
+     textMesh.text = "No Hand Hovering";
+   }
+}
+```
+`OnAttachedToHand` is an event that will be triggered when this GameObject becomes attached to the hand.
+```csharp        
+private void OnAttachedToHand(VRTRIXGloveGrab hand)
+{
+   if (textMesh != null)
+   {
+      textMesh.text = "Attached to hand: " + hand.name;
+   }
+   attachTime = Time.time;
+}
+```
+`OnDetachedFromHand` is an event that will be triggered when this GameObject is detached from the hand.
+```csharp
+private void OnDetachedFromHand(VRTRIXGloveGrab hand)
+{
+  if (textMesh != null)
+  {
+     textMesh.text = "Detached from hand: " + hand.name;
+  }
+}
+```
+`HandAttachedUpdate` is called every Update() while this GameObject is attached to the hand.
+```csharp
+private void HandAttachedUpdate(VRTRIXGloveGrab hand)
+{
+   if(textMesh != null)
+   {
+     textMesh.text = "Attached to hand: " + hand.name + "\nAttached time: " + (Time.time - attachTime).ToString("F2");
+   }
+   if (!hand.GetStandardInteractionButton())
+   {
+     StartCoroutine(LateDetach(hand));
+   }
+}
+```
