@@ -13,24 +13,24 @@ The structure of a pair of hand in VR mode when using the Interaction Engine wil
 ```
 # Getting Started 
 
-If you're looking to add **** VR support **** to your scene, you can follow these steps:
+If you're looking to add **VR support** to your scene, you can follow these steps:
 - Delete your `Main Camera` object.
 - Drag the `Hand_VR` prefab from `VRTRIX/Prefabs` into your scene.
 
-If you're looking to add **** teleport support **** to your scene, you can follow these steps:
+If you're looking to add **teleport support** to your scene, you can follow these steps:
 - Drag the `Teleporting` prefab from `VRTRIX/Prefabs` into your scene.
 - Drag the `TeleportArea` prefab from `VRTRIX/Prefabs` if you want to create an teleport-enabled area in your scene, and you can easily toggle the availability by check/uncheck the `Locked` checkbox in `VRTRIXGloveTeleportArea` script.
 - Drag the `TeleportPoint` prefab from `VRTRIX/Prefabs` if you want to create an teleport-enabled point in your scene, and you can easily toggle the availability by check/uncheck the `Locked` checkbox in `VRTRIXGloveTeleportPoint` script.
 
-If you're looking to add an **** interactable object **** to your scene, you can follow these steps:
+If you're looking to add an **interactable object** to your scene, you can follow these steps:
 - Drag the `Interactable` prefab from `VRTRIX/Prefabs` into your scene.
 
-If you're looking to add a **** throwable object **** to your scene, you can follow these steps:
+If you're looking to add a **throwable object** to your scene, you can follow these steps:
 - Drag the `ThrowableBall/ThrowableCube` prefab from `VRTRIX/Prefabs` into your scene or create your own interactive object using customized mesh.
 
-If you're looking to add an **** UI panel **** that the glove can interact with to your scene, you can follow these steps:
+If you're looking to add an **UI panel** that the glove can interact with to your scene, you can follow these steps:
 - Drag the `UI` prefab from `VRTRIX/Prefabs` into your scene and edit the Canvas to make your own UI.
 
-If you're looking to add **** VRTRIX Customized Tracking Objects **** that the glove can interact with to your scene, you can follow these steps:
+If you're looking to add **VRTRIX Customized Tracking Objects** that the glove can interact with to your scene, you can follow these steps:
 - Drag the `Sword/Shield/Extinguisher` prefab from `VRTRIX/Prefabs` into your scene depending on which hardware you want to add.
 - Pair the hardware first before you run the game. Customized Tracking Objects pairing procedures are the same as traditional HTC Vive trackers/controllers.
