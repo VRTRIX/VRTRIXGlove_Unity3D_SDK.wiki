@@ -30,7 +30,7 @@ Initialize a hand object with corresponding hand type.
 **Return**
 
 -   `true` if corresponded hand is initialized successfully.
-
+## 
 ```csharp
 void MarshalUnmananagedArray2Struct<VRTRIX_Quat>(IntPtr unmanagedArray, int length, out VRTRIX_Quat[] mangagedArray)
 ```
@@ -39,11 +39,9 @@ Marshal an unmanaged array read from low-level APIs to a customized struct `VRTR
 **Parameters**
 
 -   `unmanagedArray`: The unmanaged array from unmanaged C++ API.
-
 -   `length`: The length of the unmanaged & managed array.
-
 -   `mangagedArray`: The output managed array contains several `VRTRIX_Quat`.
-
+## 
 ```csharp
 void receivedData(HANDTYPE type)
 ```
@@ -52,7 +50,7 @@ Receive data from unmanaged C++ API through delegate method with corresponding h
 **Parameters**
 
 -   `type`: HANDTYPE enum indicate left/right hand attribute.
-
+## 
 ```csharp
 Quaternion GetReceivedRotation(VRTRIXBones bone)
 ```
@@ -65,7 +63,7 @@ Get received rotation data according to index of hand bones.
 **Return**
 
 -   Rotation in Quaternion implementation of corresponding hand bones.
-
+## 
 ```csharp
 float GetReceivedGestureAngle (VRTRIXBones bone)
 ```
@@ -78,7 +76,7 @@ Get received gesture angle to recognize gestures according to index of hand bone
 **Return**
 
 -   The angle between the back of hand and corresponding finger bones.
-
+## 
 ```csharp
 int GetReceivedDataRate()
 ```
@@ -87,7 +85,7 @@ Get received data rate per second.
 **Return**
 
 -   Number of data packets received successfully by Unity3D engine.
-
+## 
 ```csharp
 bool DataValidStatus (VRTRIXBones bone)
 ```
@@ -100,7 +98,7 @@ Get received data valid status according to index of hand bones. Data may be tag
 **Return**
 
 -   Data valid status according to index of hand bones.
-
+## 
 ```csharp
 VRTRIXGloveStatus GetReceivedStatus()
 ```
@@ -109,7 +107,7 @@ Get received glove status, including `CLOSED`, `NORMAL`,`PAUSED`,`MAGANOMALY`.
 **Return**
 
 -   Current glove status.
-
+## 
 ```csharp
 bool sendData(string s)
 ```
@@ -122,7 +120,7 @@ Send certain string to hardware through Serial Ports.
 **Return**
 
 -   `true` if the transmission is successful.
-
+## 
 ```csharp
 bool calibration()
 ```
@@ -140,7 +138,7 @@ Send the haptic feedback signal to hardware.
 **Return**
 
 -   `true` if haptic feedback signal is sent successfully.
-
+## 
 ```csharp
 void alignmentCheck(HANDTYPE type)
 ```
@@ -151,7 +149,61 @@ Align all fingers orientation to the back of hand. Note that it is a software-or
 -   `type`: HANDTYPE enum indicate left/right hand attribute.
 
 ## VRTRIXGloveVRInteraction
+```csharp
+void SetRotation(VRTRIXBones bone, Quaternion rotation, bool valid, HANDTYPE type)
+```
+Apply quaternion data received from wrapper class to bone's rotation.
 
+**Parameters**
+-   `bone`: Index of hand bones.
+-   `valid`: Data valid status according to index of hand bones.
+-   `type`: HANDTYPE enum indicate left/right hand attribute.
+##
+```csharp
+void SetPosition(VRTRIXBones bone, Vector3 pos, Quaternion rot, Vector3 offset)
+```
+Apply position data received to bone's location.
+
+**Parameters**
+-   `bone`: Index of hand bones.
+-   `pos`: 3D position received from the wrist tracker.
+-   `rot`: Current rotation of bone with corresponding index.
+-   `offset`: Wrist position refine coefficient, used to calibrate the offset between the position of tracker & wrist.
+##
+```csharp
+Quaternion GetOffset(GameObject tracker, VRTRIXDataWrapper glove, HANDTYPE type)
+```
+Get the yaw offset between magnetic North and lighthouse tracking orientation reference. 
+
+**Parameters**
+-   `tracker`: Tracker object with corresponding hand type.
+-   `glove`: Glove data streaming object.
+-   `type`: HANDTYPE enum indicate left/right hand attribute.
+
+**Return**
+-   Yaw offset in quaternion implementation
+##
+```csharp
+VRTRIXGloveGesture GetGesture (HANDTYPE type)
+```
+Get real time gesture type of corresponding hand.
+
+**Parameters**
+-   `type`: HANDTYPE enum indicate left/right hand attribute.
+
+**Return**
+-   VRTRIXGloveGesturee enum indicate the gesture type of hand.
+##
+```csharp
+GameObject CheckDeviceModelName(HANDTYPE type = HANDTYPE.NONE, InteractiveDevice device = InteractiveDevice.NONE)
+```
+Get the right 
+**Parameters**
+-   `type`: HANDTYPE enum indicate left/right hand attribute.
+
+**Return**
+-   VRTRIXGloveGesturee enum indicate the gesture type of hand.
+##
 ## VRTRIXGlovePlayer
 
 ## VRTRIXGloveGrab
