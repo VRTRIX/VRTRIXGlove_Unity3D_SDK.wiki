@@ -62,3 +62,15 @@ private void HandAttachedUpdate(VRTRIXGloveGrab hand)
    }
 }
 ```
+## `VRTRIXGloveHoverEvents`
+You can also use this script to customize all behaviors you want when hovering events occurs when grabbing, throwing interactive objects.
+
+```csharp
+using UnityEngine.Events
+using VRTRIX
+
+public UnityEvent onHandHoverBegin;
+public UnityEvent onHandHoverEnd;
+public UnityEvent onAttachedToHand;
+public UnityEvent onDetachedFromHand;
+```
