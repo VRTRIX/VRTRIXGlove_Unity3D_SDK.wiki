@@ -241,6 +241,24 @@ Get the status of grab hand gesture.
 **Return**
 -  `true` if your hand is in grabbing gesture.
 
+##
+```csharp
+bool GetPressButtonDown()
+```
+Get the status of touch hand gesture.
+
+**Return**
+-  `true` if your hand is in touch gesture.
+
+##
+```csharp
+bool GetTeleportButton()()
+```
+Get the status of teleport hand gesture.
+
+**Return**
+-  `true` if your hand is in teleport gesture.
+
 ## VRTRIXGloveThrowable
 
 ## VRTRIXInteractable
