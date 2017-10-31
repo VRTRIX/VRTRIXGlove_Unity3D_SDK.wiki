@@ -1,6 +1,8 @@
 # C++ DLL for Unity 3D Plugin
 
-## `bool get_LH_port(char* buf)`
+```csharp
+bool get_LH_port(char* buf)
+```
 
 Auto Detect Serial Port Name/Number for Left-Hand Glove from Win32 API.
 
@@ -12,8 +14,9 @@ Auto Detect Serial Port Name/Number for Left-Hand Glove from Win32 API.
 
 -   `true` if found the Left-Hand Receiver, `false` if no Left-Hand Receiver found.
 
-
-## `bool get_RH_port(char* buf)`
+```csharp
+bool get_RH_port(char* buf)
+```
 
 Auto Detect Serial Port Name/Number for Right-Hand Glove from Win32 API.
 
@@ -25,8 +28,9 @@ Auto Detect Serial Port Name/Number for Right-Hand Glove from Win32 API.
 
 -   `true` if found the Right-Hand Receiver, `false` if no Right-Hand Receiver found.
 
-
-## `SerialPort* init_port()`
+```csharp
+SerialPort* init_port()
+```
 
 Creat a new instance of `SerialPort` class.
 
@@ -34,7 +38,9 @@ Creat a new instance of `SerialPort` class.
 
 -   Return a new instance of `SerialPort` class.
 
-## `bool open_port(SerialPort *sp, const char* com_port_name, int baud_rate, HANDTYPE type)`
+```csharp
+bool open_port(SerialPort *sp, const char* com_port_name, int baud_rate, HANDTYPE type)
+```
 
 Open a Serial Port using serial port name & baud rate.
 
@@ -49,7 +55,9 @@ Open a Serial Port using serial port name & baud rate.
 
 -   `true` if the serial port successfully opened, `false` if the serial port open failed.
 
-## `int data_write(SerialPort *sp , const char* buf)`
+```csharp
+int data_write(SerialPort *sp , const char* buf)
+```
 
 Synchronized Write string/char array through serial port.
 
@@ -62,7 +70,9 @@ Synchronized Write string/char array through serial port.
 
 -   Return the number of bytes that has been received by serial port.
 
-## `typedef void(__stdcall *ReceivedDataCallback)(VRTRIX_Quat* data_buf, int data_rate)`
+```csharp
+typedef void(__stdcall *ReceivedDataCallback)(VRTRIX_Quat* data_buf, int data_rate)
+```
 
 Define a function pointer used for receiving data call back (C# Delegate).
 
@@ -71,7 +81,9 @@ Define a function pointer used for receiving data call back (C# Delegate).
 -   `VRTRIX_Quat* data_buf`: Data buffer that store imu data struct array.
 -   `int data_rate`: Data transmission rate calculated (data packets received number per second).
 
-## `void __stdcall RegisterDataCallback(SerialPort* sp, ReceivedDataCallback callback)`
+```csharp
+void __stdcall RegisterDataCallback(SerialPort* sp, ReceivedDataCallback callback)
+```
 
 Register a data read call back for a specified serial port instance. Used for asynchronized data read from serial port.
 
@@ -81,7 +93,9 @@ Register a data read call back for a specified serial port instance. Used for as
 -   `ReceivedDataCallback callback`: A `ReceivedDataCallback` instance.
 
 
-## `bool close_port(SerialPort *sp)`
+```csharp
+bool close_port(SerialPort *sp)
+```
 
 Close serial port.
 
