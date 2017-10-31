@@ -1,4 +1,6 @@
 # Unmanaged C++ APIs
+
+Here is a list of all documented namespaces with brief descriptions:
 ```csharp
 bool get_LH_port(char* buf)
 ```
