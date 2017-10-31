@@ -88,4 +88,45 @@ public void ShowLogo(){}
 ```
 
 ## `VRTRIXGloveGestureRecognition`
-Y
+You can use this script to customize/add gestures. Currently there are four basic gesture for demonstration in the example scene (`BUTTONCLICK`, `BUTTONOK`, `BUTTONGRAB`, `BUTTONTELEPORT`). You can add more features to varieties of hand gestures.
+
+```csharp
+using VRTRIX
+
+public enum VRTRIXGloveGesture
+{
+   BUTTONCLICK,
+   BUTTONOK,
+   BUTTONGRAB,
+   BUTTONTELEPORT,
+   BUTTONNONE
+};
+```
+Example for implementation of button click gesture:
+```csharp
+if (ThumbCurve && MiddleCurve && RingCurve && PinkyCurve && !IndexCurve)
+{
+   return VRTRIXGloveGesture.BUTTONCLICK;
+}
+```
+Example for implementation of OK gesture:
+```csharp
+if (ThumbCurve && IndexCurve && !MiddleCurve && !RingCurve && !PinkyCurve)
+{
+   return VRTRIXGloveGesture.BUTTONOK;
+}
+```
+Example for implementation of button click gesture:
+```csharp
+if (ThumbCurve && MiddleCurve && RingCurve && PinkyCurve && !IndexCurve)
+{
+   return VRTRIXGloveGesture.BUTTONCLICK;
+}
+```
+Example for implementation of grab gesture:
+```csharp
+if (ThumbCurve && MiddleCurve && RingCurve && PinkyCurve && IndexCurve)
+{
+   return VRTRIXGloveGesture.BUTTONGRAB;
+}
+```
