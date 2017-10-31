@@ -1,1 +1,0 @@
-# VRTRIX Glove APIs
