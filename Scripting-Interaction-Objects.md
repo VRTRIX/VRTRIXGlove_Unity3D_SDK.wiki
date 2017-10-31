@@ -74,3 +74,18 @@ public UnityEvent onHandHoverEnd;
 public UnityEvent onAttachedToHand;
 public UnityEvent onDetachedFromHand;
 ```
+## `VRTRIXGloveButtons`
+You can use this script to customize/add functionality to buttons. Currently there are four basic buttons for demonstration in the example scene (Reset Scene, Vibrate, Hide Logo, Show Logo). You can add more features to varieties of buttons/UI.
+
+```csharp
+using UnityEngine
+using VRTRIX
+
+public void ResetScene(){}
+public void Vibrate(VRTRIXGloveGrab hand){}
+public void HideLogo(){}
+public void ShowLogo(){}
+```
+
+## `VRTRIXGloveGestureRecognition`
+Y
