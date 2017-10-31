@@ -116,13 +116,6 @@ if (ThumbCurve && IndexCurve && !MiddleCurve && !RingCurve && !PinkyCurve)
    return VRTRIXGloveGesture.BUTTONOK;
 }
 ```
-Example for implementation of button click gesture:
-```csharp
-if (ThumbCurve && MiddleCurve && RingCurve && PinkyCurve && !IndexCurve)
-{
-   return VRTRIXGloveGesture.BUTTONCLICK;
-}
-```
 Example for implementation of grab gesture:
 ```csharp
 if (ThumbCurve && MiddleCurve && RingCurve && PinkyCurve && IndexCurve)
