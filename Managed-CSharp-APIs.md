@@ -4,7 +4,6 @@ Here is a list of all documented namespaces with brief descriptions:
 - namespace [VRTRIX](#vrtrix)
   - class  [VRTRIXDataWrapper](#vrtrixdatawrapper)
   - class  [VRTRIXGloveVRInteraction](#vrtrixglovevrinteraction)
-  - class  [VRTRIXGlovePlayer](#vrtrixgloveplayer)
   - class  [VRTRIXGloveGrab](#vrtrixglovegrab)
   - class  [VRTRIXGloveThrowable](#vrtrixglovethrowable)
   - class  [VRTRIXInteractable](#vrtrixinteractable)
@@ -192,21 +191,55 @@ Get real time gesture type of corresponding hand.
 -   `type`: HANDTYPE enum indicate left/right hand attribute.
 
 **Return**
--   VRTRIXGloveGesturee enum indicate the gesture type of hand.
+-   VRTRIXGloveGesture enum indicate the gesture type of hand.
 ##
 ```csharp
 GameObject CheckDeviceModelName(HANDTYPE type = HANDTYPE.NONE, InteractiveDevice device = InteractiveDevice.NONE)
 ```
-Get the right 
+Get the right gameobject in the tracked objects list that correspond to certain device index.
 **Parameters**
--   `type`: HANDTYPE enum indicate left/right hand attribute.
+-   `type` (Optional): HANDTYPE enum indicate left/right hand attribute.
+-   `device` (Optional): InteractiveDevice enum indicate which kind of VRTRIX hardware it belongs
 
 **Return**
--   VRTRIXGloveGesturee enum indicate the gesture type of hand.
-##
-## VRTRIXGlovePlayer
+-   The gameobject in the tracked objects list that correspond to certain device index.
 
 ## VRTRIXGloveGrab
+```csharp
+void AttachObject(GameObject objectToAttach, AttachmentFlags flags = defaultAttachmentFlags, string attachmentPoint = "")
+```
+Attach a GameObject to this GameObject.
+**Parameters**
+-   `objectToAttach` : The GameObject to attach.
+-   `flags` (Optional): The attach modes to use for attaching the object.
+-   `attachmentPoint` (Optional): Name of the GameObject in the hierarchy of this Hand which should act as the attachment point for this GameObject.
+##
+```csharp
+void DetachObject(GameObject objectToDetach, bool restoreOriginalParent = true)
+```
+Detach a GameObject from this GameObject.
+**Parameters**
+-   `objectToDetach` : The GameObject to detach from this Hand
+-   `restoreOriginalParent` (Optional): Whether to restore original parent after detachment.
+##
+```csharp
+Transform GetAttachmentTransform(string attachmentPoint = "")
+```
+Get the transform of object which should be attached when grabbing if the attachment point is not specified.
+**Parameters**
+-   `attachmentPoint` : Specified attachment point.
+
+**Return**
+-   The transform of object which should be attached.
+
+##
+```csharp
+bool GetStandardInteractionButton()
+```
+Get the status of grab hand gesture.
+
+**Return**
+-  `true` if your hand is in grabbing gesture.
 
 ## VRTRIXGloveThrowable
 
