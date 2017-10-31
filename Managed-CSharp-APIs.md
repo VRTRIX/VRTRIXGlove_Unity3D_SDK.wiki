@@ -18,9 +18,9 @@ Here is a list of all documented namespaces with brief descriptions:
 # VRTRIX
 
 ## VRTRIXDataWrapper
-### ```csharp
-### bool Init(HANDTYPE type)
-### ```
+```csharp
+bool Init(HANDTYPE type)
+```
 Initialize a hand object with corresponding hand type.
 
 **Parameters**
@@ -32,7 +32,7 @@ Initialize a hand object with corresponding hand type.
 -   `true` if corresponded hand is initialized successfully.
 
 ```csharp
-### void MarshalUnmananagedArray2Struct<VRTRIX_Quat>(IntPtr unmanagedArray, int length, out VRTRIX_Quat[] mangagedArray)
+void MarshalUnmananagedArray2Struct<VRTRIX_Quat>(IntPtr unmanagedArray, int length, out VRTRIX_Quat[] mangagedArray)
 ```
 Initialize a hand object with corresponding hand type.
 
