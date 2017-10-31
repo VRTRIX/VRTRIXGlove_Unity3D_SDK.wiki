@@ -17,7 +17,7 @@
     - [[Throwing]]
     - [[UI and Buttons]]
 
-[[VRTRIX Glove APIs | VRTRIX Glove APIs]]
+[[VRTRIX Glove API Documentation | VRTRIX Glove API Documentation]]
   - **[[Managed CSharp APIs]]**
   - **[[Unmanaged CPP APIs]]**
 
