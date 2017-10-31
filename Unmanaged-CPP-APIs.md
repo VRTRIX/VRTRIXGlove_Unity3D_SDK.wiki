@@ -1,5 +1,4 @@
-# C++ DLL for Unity 3D Plugin
-
+# Unmanaged C++ APIs
 ```csharp
 bool get_LH_port(char* buf)
 ```
