@@ -1,6 +1,11 @@
 # Unmanaged C++ APIs
 
 Here is a list of all documented namespaces with brief descriptions:
+
+- namespace [VRTRIX](#vrtrix)
+  - class  [VRTRIXDataWrapper](#vrtrixdatawrapper)
+    - [bool get_LH_port(char* buf)](#bool-get_lH_port(char*-buf))
+
 ```csharp
 bool get_LH_port(char* buf)
 ```
