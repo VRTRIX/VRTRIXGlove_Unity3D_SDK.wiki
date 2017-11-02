@@ -259,7 +259,6 @@ Get the status of teleport hand gesture.
 -  `true` if your hand is in teleport gesture.
 
 ## VRTRIXGloveHoverEvents
-##
 ```csharp
 public UnityEvent onHandHoverBegin;
 public UnityEvent onHandHoverEnd;
@@ -269,7 +268,6 @@ public UnityEvent onDetachedFromHand;
 Handler when hand hover begin, hover end, attached object to hand and detached from hand.
 
 ## VRTRIXVelocityEstimator
-## 
 ```csharp
 void BeginEstimatingVelocity()
 ```
@@ -316,7 +314,6 @@ Get estimated acceleration.
 ## VRTRIXGloveButtons
 
 ## VRTRIXGloveGestureRecognition
-##
 ```csharp
 VRTRIXGloveGesture GestureDetection(VRTRIXDataWrapper hand, HANDTYPE type)
 ```
@@ -328,7 +325,6 @@ Get current gesture of specified hand and hand type.
 **Return**
 -   Gesture enum, including `BUTTONCLICK`, `BUTTONOK`, `BUTTONGRAB`, `BUTTONTELEPORT` by default. 
 ## VRTRIXUtilities
-##
 ```csharp
 string GetBoneName(int id)
 ```
@@ -351,7 +347,6 @@ Get hand bone index according to its bone name.
 -   Hand bone index. 
 
 ## enums
-##
 ```csharp
 enum VRTRIXGloveRunningMode
 enum VRTRIXBones
