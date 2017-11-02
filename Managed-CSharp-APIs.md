@@ -208,6 +208,7 @@ Get the right gameobject in the tracked objects list that correspond to certain 
 void AttachObject(GameObject objectToAttach, AttachmentFlags flags = defaultAttachmentFlags, string attachmentPoint = "")
 ```
 Attach a GameObject to this GameObject.
+
 **Parameters**
 -   `objectToAttach` : The GameObject to attach.
 -   `flags` (Optional): The attach modes to use for attaching the object.
@@ -225,6 +226,7 @@ Detach a GameObject from this GameObject.
 Transform GetAttachmentTransform(string attachmentPoint = "")
 ```
 Get the transform of object which should be attached when grabbing if the attachment point is not specified.
+
 **Parameters**
 -   `attachmentPoint` : Specified attachment point.
 
@@ -312,12 +314,36 @@ Get estimated acceleration.
 ## VRTRIXGloveTeleport
 
 ## VRTRIXGloveButtons
+```csharp
+void ResetScene()
+```
+Reset the example scene, move all objects to original location.
 
+##
+```csharp
+void Vibrate(VRTRIXGloveGrab hand)
+```
+Vibrate the corresponded hand which touched the button.
+
+**Parameters**
+-   `hand` : Specified hand object.
+
+##
+```csharp
+void HideLogo()
+```
+Hide logo in demo scene.
+##
+```csharp
+void ShowLogo()
+```
+Show logo in demo scene.
 ## VRTRIXGloveGestureRecognition
 ```csharp
 VRTRIXGloveGesture GestureDetection(VRTRIXDataWrapper hand, HANDTYPE type)
 ```
 Get current gesture of specified hand and hand type.
+
 **Parameters**
 -   `hand` : Specified hand object.
 -   `type`: HANDTYPE enum indicate left/right hand attribute.
@@ -340,6 +366,7 @@ Get hand bone name according to its bone index.
 int GetBoneIndex(string name)
 ```
 Get hand bone index according to its bone name.
+
 **Parameters**
 -   `name` : Bone name.
 
