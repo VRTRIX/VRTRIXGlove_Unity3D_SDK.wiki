@@ -7,7 +7,6 @@ Here is a list of all documented namespaces with brief descriptions:
   - class  [VRTRIXGloveGrab](#vrtrixglovegrab)
   - class  [VRTRIXGloveHoverEvents](#vrtrixglovehoverevents)
   - class  [VRTRIXVelocityEstimator](#vrtrixvelocityestimator)
-  - class  [VRTRIXGloveTeleport](#vrtrixgloveteleport)
   - class  [VRTRIXGloveButtons](#vrtrixglovebuttons)
   - class  [VRTRIXGloveGestureRecognition](#vrtrixglovegesturerecognition)
   - class  [VRTRIXUtilities](#vrtrixutilities)
@@ -218,6 +217,7 @@ Attach a GameObject to this GameObject.
 void DetachObject(GameObject objectToDetach, bool restoreOriginalParent = true)
 ```
 Detach a GameObject from this GameObject.
+
 **Parameters**
 -   `objectToDetach` : The GameObject to detach from this Hand
 -   `restoreOriginalParent` (Optional): Whether to restore original parent after detachment.
@@ -310,8 +310,6 @@ Get estimated acceleration.
 **Return**
 
 -  Estimated acceleration in Vector3.
-
-## VRTRIXGloveTeleport
 
 ## VRTRIXGloveButtons
 ```csharp
