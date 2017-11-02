@@ -5,8 +5,7 @@ Here is a list of all documented namespaces with brief descriptions:
   - class  [VRTRIXDataWrapper](#vrtrixdatawrapper)
   - class  [VRTRIXGloveVRInteraction](#vrtrixglovevrinteraction)
   - class  [VRTRIXGloveGrab](#vrtrixglovegrab)
-  - class  [VRTRIXGloveThrowable](#vrtrixglovethrowable)
-  - class  [VRTRIXInteractable](#vrtrixinteractable)
+  - class  [VRTRIXGloveHoverEvents](#vrtrixglovehoverevents)
   - class  [VRTRIXVelocityEstimator](#vrtrixvelocityestimator)
   - class  [VRTRIXGloveTeleport](#vrtrixgloveteleport)
   - class  [VRTRIXGloveButtons](#vrtrixglovebuttons)
@@ -259,18 +258,105 @@ Get the status of teleport hand gesture.
 **Return**
 -  `true` if your hand is in teleport gesture.
 
-## VRTRIXGloveThrowable
-
-## VRTRIXInteractable
+## VRTRIXGloveHoverEvents
+##
+```csharp
+public UnityEvent onHandHoverBegin;
+public UnityEvent onHandHoverEnd;
+public UnityEvent onAttachedToHand;
+public UnityEvent onDetachedFromHand;
+```
+Handler when hand hover begin, hover end, attached object to hand and detached from hand.
 
 ## VRTRIXVelocityEstimator
+## 
+```csharp
+void BeginEstimatingVelocity()
+```
+Begin velocity estimation when throwing object.
+
+##
+```csharp
+void FinishEstimatingVelocity()
+```
+Finish velocity estimation when throwing object.
+
+##
+```csharp
+Vector3 GetVelocityEstimate()
+```
+Get estimated velocity.
+
+**Return**
+
+-  Estimated velocity in Vector3.
+
+##
+```csharp
+Vector3 GetAngularVelocityEstimate()
+```
+Get estimated angular velocity.
+
+**Return**
+
+-  Estimated angular velocity in Vector3.
+
+##
+```csharp
+Vector3 GetAccelerationEstimate()
+```
+Get estimated acceleration.
+
+**Return**
+
+-  Estimated acceleration in Vector3.
 
 ## VRTRIXGloveTeleport
 
 ## VRTRIXGloveButtons
 
 ## VRTRIXGloveGestureRecognition
+##
+```csharp
+VRTRIXGloveGesture GestureDetection(VRTRIXDataWrapper hand, HANDTYPE type)
+```
+Get current gesture of specified hand and hand type.
+**Parameters**
+-   `hand` : Specified hand object.
+-   `type`: HANDTYPE enum indicate left/right hand attribute.
 
+**Return**
+-   Gesture enum, including `BUTTONCLICK`, `BUTTONOK`, `BUTTONGRAB`, `BUTTONTELEPORT` by default. 
 ## VRTRIXUtilities
+##
+```csharp
+string GetBoneName(int id)
+```
+Get hand bone name according to its bone index.
+**Parameters**
+-   `id` : Bone Index.
+
+**Return**
+-   Hand bone name. 
+
+##
+```csharp
+int GetBoneIndex(string name)
+```
+Get hand bone index according to its bone name.
+**Parameters**
+-   `name` : Bone name.
+
+**Return**
+-   Hand bone index. 
 
 ## enums
+##
+```csharp
+enum VRTRIXGloveRunningMode
+enum VRTRIXBones
+enum VRTRIXGloveGesture
+enum HANDTYPE
+enum VRTRIXGloveStatus
+enum InteractiveDevice
+```
