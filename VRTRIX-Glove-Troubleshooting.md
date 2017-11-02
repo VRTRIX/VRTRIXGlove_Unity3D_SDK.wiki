@@ -20,4 +20,8 @@ If you feel the hand's position is jittering a little bit, please ensure there i
 If you feel the finger's orientation is not correct or stable, please ensure there is no significant magnetic source near your hands. Move away your hands from any magnetic interference including hard irons, earphones, smart phones, then doing the 8-figured calibration process as following:
 
 ![](https://raw.githubusercontent.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/master/docs/img/unity_import.png?token=AXxfqGhUVa4pG4-IGYEYAQTCWEs9ZLB0ks5Z-2o8wA%3D%3D)
+
+## Any Other Issues?
+
+If you encounter any other issues, please feel free to contact us at info@vrtrix.com
  
