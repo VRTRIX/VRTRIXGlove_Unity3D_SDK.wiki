@@ -39,7 +39,7 @@ The core prefabs are Hand_3D & Hand_VR. They includes all low-level data streami
 
 Three demo scenes are included in the unity package. The first one is 3D mode data stream reading and glove status checking, you don't have to wear/pair the tracker for this scene. The second one is data stream reading in VR mode, it also includes the auto-alignment of heading and auto-detection of left/right hand.The third one is the demonstration of most interaction behaviors in VR experience, including teleporting, grabbing, throwing, gesture detection, UI and button touching. More interactions will be added in the future.
 
-###  **[[API Documentation | API Documentation]]**
+###  **[[API Documentation | VRTRIX Glove API Documentation]]**
 
 VRTRIX Glove APIs makes users able to get hands data stream, enable / disable some functions and access the low-level hardware functions including vibration/hardware magnetic calibration etc. Those APIs include managed CSharp API from Unity Scripts Classes and unmanaged C++ API from compiled dynamic linked library.
 
