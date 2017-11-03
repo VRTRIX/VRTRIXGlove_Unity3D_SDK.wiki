@@ -2,6 +2,8 @@
 This VRTRIX Glove Unity3D Plugin includes assets that you can use to develop applications in Unity on your Windows PC while using our VRTRIX Data Glove. These assets include hand prefabs, scripts and some simple examples to help you quickly get the hand on development in both 3D & VR environment. This wiki documented in detail from the installation of hardware driver to the usage of each API member functions.
 
 ## Installing VRTRIX Data Glove
+Before starting to develop, you should follow some basic steps to install the driver, change the driving setting and install SteamVR runtime for VR application developing.
+
 - The hardware driver is included [here][hardware driver]. Unzip the file and install the exe file step by step, then you will find out two virtual COM ports show up in the Device Manager -> Ports(COM & LPT) if you plug in our two USB dongles. Please note that USB3.0 Ports are recommended.
 
 - Then please follow the instructions below to change the driver default setting:
