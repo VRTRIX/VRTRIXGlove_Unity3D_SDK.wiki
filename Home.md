@@ -2,18 +2,25 @@
 This VRTRIX Glove Unity3D Plugin includes assets that you can use to develop applications in Unity on your Windows PC while using our VRTRIX Data Glove. These assets include hand prefabs, scripts and some simple examples to help you quickly get the hand on development in both 3D & VR environment. This wiki documented in detail from the installation of hardware driver to the usage of each API member functions.
 
 ## Installing VRTRIX Data Glove
-Before starting to develop, you should follow some basic steps to install the driver, change the driving setting and install SteamVR runtime for VR application developing.
+Before starting to develop, you should follow some basic steps to install the driver and install SteamVR runtime for VR application developing.
 
-- The hardware driver is included [here][hardware driver]. Unzip the file and install the exe file step by step, then you will find out two virtual COM ports show up in the Device Manager -> Ports(COM & LPT) if you plug in our two USB dongles. Please note that USB3.0 Ports are recommended.
+- The hardware driver is included [here][hardware driver] and the manual is included [here][docs]. Double-click to install the exe file step by step, then you will find out two virtual COM ports show up in the Device Manager -> Ports(COM & LPT) if you plug in our two USB dongles.
 
-- Then please follow the instructions below to change the driver default setting:
-![](https://raw.githubusercontent.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/master/docs/img/driver_setting.gif)
+- Please be sure that two USB dongles are plugged in properly, then open the shortcut (VRTRIXGloveConfigTool) created automatically on the desktop,  press `Reset Latency Timer` button from the main menu or the context menu when right-click the app blank area.
 
-- To set up the software development environment, just simply download & install SteamVR.
+- To set up the VR software development environment, just simply download & install SteamVR.
 
-After these three steps, please press the power button on your data glove and hold for ~2 seconds, the LED will flash blue quickly and then remain solid blue which indicate that your data glove is powered on. 
+- After these three steps, please press the power button shortly, the LED will flash blue quickly and then slow down which indicate that your data glove is powered on. If your data gloves have been paired to USB dongles successfully, the glove icon on the app will remain solid green, as following:
 
-You should also pair the HTC Vive Trackers for your both hands with your VR headset through SteamVR before starting VR application development.
+Or, if the icons appear like following, then you should repair the gloves to the dongle.
+
+Or, if the icons appear like following, then you should double check whether you have plugged in dongles properly
+
+You should also pair the HTC Vive Trackers for your both hands with your VR headset through SteamVR before starting VR application development. If your trackers has been connected successfully, the LED on tracker will remain solid green and the tracker icon on the app will appear as following:
+
+- To pair the data gloves with USB dongles, please press the `Pair Left Hand Glove`/`Pair Right Hand Glove` button on the app, after the following dialog pop out, you start to press&hold the button on the glove hardware until it flashed in one-fast-one-show manner which makes the glove switch to pairing mode. 
+
+When the glove is paired successfully then the following dialog will pop out:
 
 ## Adding VRTRIX Data Glove to Unity Projects
 - Open an existing project or start a new one in the Unity Editor.
@@ -49,3 +56,4 @@ VRTRIX Glove Troubleshooting documents solutions for some frequent asked questio
 
 
 [hardware driver]: https://github.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/tree/master/drivers "hardware driver"
+[docs]: https://github.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/tree/master/docs "docs"
