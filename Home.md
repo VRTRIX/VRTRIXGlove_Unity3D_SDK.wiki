@@ -7,20 +7,37 @@ Before starting to develop, you should follow some basic steps to install the dr
 - The hardware driver is included [here][hardware driver] and the manual is included [here][docs]. Double-click to install the exe file step by step, then you will find out two virtual COM ports show up in the Device Manager -> Ports(COM & LPT) if you plug in our two USB dongles.
 
 - Please be sure that two USB dongles are plugged in properly, then open the shortcut (VRTRIXGloveConfigTool) created automatically on the desktop,  press `Reset Latency Timer` button from the main menu or the context menu when right-click the app blank area.
+<img src="https://github.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/blob/master/docs/img/resetlatencytimer.png" width="300">
 
 - To set up the VR software development environment, just simply download & install SteamVR.
 
 - After these three steps, please press the power button shortly, the LED will flash blue quickly and then slow down which indicate that your data glove is powered on. If your data gloves have been paired to USB dongles successfully, the glove icon on the app will remain solid green, as following:
 
+<img src="https://github.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/blob/master/docs/img/paired.png" width="250">
+
 Or, if the icons appear like following, then you should repair the gloves to the dongle.
+
+![](https://github.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/blob/master/docs/img/notpaired.png)
 
 Or, if the icons appear like following, then you should double check whether you have plugged in dongles properly
 
+![](https://github.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/blob/master/docs/img/donglenotfound.png)
+
 You should also pair the HTC Vive Trackers for your both hands with your VR headset through SteamVR before starting VR application development. If your trackers has been connected successfully, the LED on tracker will remain solid green and the tracker icon on the app will appear as following:
 
-- To pair the data gloves with USB dongles, please press the `Pair Left Hand Glove`/`Pair Right Hand Glove` button on the app, after the following dialog pop out, you start to press&hold the button on the glove hardware until it flashed in one-fast-one-show manner which makes the glove switch to pairing mode. 
+![](https://github.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/blob/master/docs/img/allready.png)
+
+- To pair the data gloves with USB dongles, please press the `Pair Left Hand Glove`/`Pair Right Hand Glove` button on the app:
+
+<img src="https://github.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/blob/master/docs/img/pairglove.png" width="300">
+
+after the following dialog pop out, you start to press&hold the button on the glove hardware until it flashed in one-fast-one-show manner which makes the glove switch to pairing mode. 
+
+<img src="https://github.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/blob/master/docs/img/pairglovedialog.png" width="490">
 
 When the glove is paired successfully then the following dialog will pop out:
+
+![](https://github.com/VRTRIX/VRTRIXGlove_Unity3D_SDK/blob/master/docs/img/pairsuccess.png)
 
 ## Adding VRTRIX Data Glove to Unity Projects
 - Open an existing project or start a new one in the Unity Editor.
